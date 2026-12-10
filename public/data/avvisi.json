@@ -1,7 +1,37 @@
 {
-  "version": 12,
-  "updatedAt": "2026-10-16T10:10:00.000Z",
+  "version": 16,
+  "updatedAt": "2026-11-23T16:51:47.376Z",
   "items": [
+    {
+      "id": "vacanze-natale-2026-27",
+      "title": "Messa di Natale e vacanze natalizie 2026/27",
+      "description": "Avviso n. 3: venerdì 18 dicembre alle 10:00 Messa di Natale nella nostra chiesa; dopo la Messa, verso le 11:00, tutti liberi di andare a casa. Vacanze da sabato 19 dicembre 2026 a mercoledì 6 gennaio 2027 compresi; rientro a scuola giovedì 7 gennaio 2027.",
+      "date": "2026-11-23",
+      "audience": "secondaria",
+      "file": "/documenti-files/vacanze-natale-2026-27.pdf",
+      "active": true,
+      "until": "2027-01-07"
+    },
+    {
+      "id": "ricevimento-generale-dicembre-2026",
+      "title": "Ricevimento generale dei genitori — dicembre 2026",
+      "description": "Avviso n. 1: gli insegnanti saranno a scuola dalle 16:30 alle 19:00 per il ricevimento generale dei genitori. Mercoledì 2 dicembre classi 1ªA e 1ªB, giovedì 3 dicembre classi 2ªA e 2ªB, mercoledì 9 dicembre classi 3ªA e 3ªB.",
+      "date": "2026-11-17",
+      "audience": "secondaria",
+      "file": "/documenti-files/ricevimento-generale-dicembre-2026.pdf",
+      "active": true,
+      "until": "2026-12-09"
+    },
+    {
+      "id": "ponte-immacolata-2026",
+      "title": "Sospensione delle lezioni — 7 e 8 dicembre",
+      "description": "Avviso n. 2: attività scolastica sospesa lunedì 7 dicembre (ponte da calendario regionale) e martedì 8 dicembre (festa dell’Immacolata).",
+      "date": "2026-11-17",
+      "audience": "secondaria",
+      "file": "/documenti-files/ponte-immacolata-2026.pdf",
+      "active": true,
+      "until": "2026-12-08"
+    },
     {
       "id": "soggiorni-studio-2027-incontro",
       "title": "Soggiorni studio 2027 — incontro informativo giovedì 22 ottobre",
